@@ -1,0 +1,11 @@
+// RCDATA 333..342: the planet facts (9 NUL-terminated strings each), loaded by Sub39_loadPlanetFacts (1010:4e9e)
+333 RCDATA "rcdata_333.bin"
+334 RCDATA "rcdata_334.bin"
+335 RCDATA "rcdata_335.bin"
+336 RCDATA "rcdata_336.bin"
+337 RCDATA "rcdata_337.bin"
+338 RCDATA "rcdata_338.bin"
+339 RCDATA "rcdata_339.bin"
+340 RCDATA "rcdata_340.bin"
+341 RCDATA "rcdata_341.bin"
+342 RCDATA "rcdata_342.bin"

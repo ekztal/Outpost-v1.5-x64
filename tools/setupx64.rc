@@ -1,0 +1,27 @@
+// tools/setupx64.rc - SetupX64.exe resources: the Outpost icon (also copied out as OUTPOST.ico) and the dialog
+#include <windows.h>
+#include "setupx64_ids.h"
+
+1 ICON "winhost/res/ico_OP.ico"
+OPICON RCDATA "winhost/res/ico_OP.ico"
+
+IDD_SETUP DIALOGEX 0, 0, 300, 220
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Outpost 1.51 - Rebuild Setup"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Outpost 1.51 - Rebuild Setup", IDC_TITLE, 12, 8, 280, 12
+    LTEXT           "Installs the rebuilt game from an extracted Outpost CD folder: the game files from RESOURCE.000, the CD's BITMAPS, MUSIC and VIDEOS folders copied beside OUTPOST, and OUTPOST.INI's opimage= path set to this folder.", IDC_SUBTITLE, 12, 22, 280, 32
+    LTEXT           "Extracted Outpost CD folder:", IDC_SRCLABEL, 12, 60, 200, 9
+    EDITTEXT        IDC_SRC, 12, 70, 240, 14, ES_AUTOHSCROLL
+    PUSHBUTTON      "Browse...", IDC_SRCBROWSE, 256, 69, 36, 16
+    LTEXT           "Install folder (OUTPOST and the CD folders go here):", IDC_DESTLABEL, 12, 90, 200, 9
+    EDITTEXT        IDC_DEST, 12, 100, 240, 14, ES_AUTOHSCROLL
+    PUSHBUTTON      "Browse...", IDC_DESTBROWSE, 256, 99, 36, 16
+    AUTOCHECKBOX    "Create a Start Menu shortcut", IDC_SHORTCUT, 12, 122, 140, 10
+    AUTOCHECKBOX    "Launch Outpost Rebuild when finished", IDC_LAUNCH, 160, 122, 136, 10
+    LTEXT           "", IDC_STATUS, 12, 136, 280, 40
+    CONTROL         "", IDC_PROGRESS, "msctls_progress32", WS_BORDER, 12, 180, 280, 10
+    DEFPUSHBUTTON   "Install", IDOK, 190, 197, 48, 18
+    PUSHBUTTON      "Close", IDCANCEL, 244, 197, 48, 18
+END

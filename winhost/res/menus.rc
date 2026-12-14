@@ -1,0 +1,136 @@
+OPPOPMENU MENU
+BEGIN
+  POPUP ""
+  BEGIN
+    POPUP "System"
+    BEGIN
+      MENUITEM "Minimize", 300
+      MENUITEM SEPARATOR
+      MENUITEM "Close", 302
+    END
+    POPUP "File"
+    BEGIN
+      MENUITEM "Save", 101, GRAYED
+      MENUITEM "Save As...", 102, GRAYED
+      MENUITEM SEPARATOR
+      MENUITEM "Exit            Alt-X", 103
+    END
+    POPUP "Control"
+    BEGIN
+      MENUITEM "Run a Turn                 ^T", 104, GRAYED
+      MENUITEM "Run Multiple Turns... F5", 305, GRAYED
+      MENUITEM SEPARATOR
+      MENUITEM "Preferences...", 110
+      MENUITEM SEPARATOR
+      MENUITEM "Arrange Icons", 120, GRAYED
+    END
+    POPUP "Level"
+    BEGIN
+      MENUITEM "Surface               Alt-0", 105, CHECKED
+      MENUITEM "Underground 1   Alt-1", 106, GRAYED
+      MENUITEM "Underground 2   Alt-2", 107, GRAYED
+      MENUITEM "Underground 3   Alt-3", 108, GRAYED
+      MENUITEM "Underground 4   Alt-4", 109, GRAYED
+    END
+    POPUP "Help"
+    BEGIN
+      MENUITEM "Help...       F1", 111
+      MENUITEM "Document", 113
+      MENUITEM "About...", 112, GRAYED
+    END
+  END
+END
+
+TILEMENU MENU
+BEGIN
+  POPUP ""
+  BEGIN
+    MENUITEM "Building Description", 118
+    POPUP "&Transit"
+    BEGIN
+      MENUITEM "&Transfer assets", 512, GRAYED
+      MENUITEM "&Assign Trucks", 514, GRAYED
+      MENUITEM "&Routing", 513, GRAYED
+    END
+    MENUITEM SEPARATOR
+    MENUITEM "&Help...", 119
+  END
+END
+
+TPPOPMENU MENU
+BEGIN
+  POPUP ""
+  BEGIN
+    POPUP "System"
+    BEGIN
+      MENUITEM "Minimize", 300, GRAYED
+      MENUITEM SEPARATOR
+      MENUITEM "Close", 302, GRAYED
+    END
+    POPUP "Help"
+    BEGIN
+      MENUITEM "Help... F1", 111
+    END
+  END
+END
+
+SCPOPMENU MENU
+BEGIN
+  POPUP ""
+  BEGIN
+    POPUP "System"
+    BEGIN
+      MENUITEM "Restore", 297, GRAYED
+      MENUITEM "Move", 298
+      MENUITEM "Size", 299, GRAYED
+      MENUITEM "Minimize", 300, GRAYED
+      MENUITEM SEPARATOR
+      MENUITEM "Close", 302, GRAYED
+    END
+    POPUP "Tools"
+    BEGIN
+      MENUITEM "Name", 114
+      MENUITEM "Toggle elevation map", 117
+    END
+    POPUP "Help"
+    BEGIN
+      MENUITEM "Help... F1", 111
+    END
+  END
+END
+
+PCPOPMENU MENU
+BEGIN
+  POPUP ""
+  BEGIN
+    POPUP "System"
+    BEGIN
+      MENUITEM "Restore", 297, GRAYED
+      MENUITEM "Move", 298
+      MENUITEM "Size", 299, GRAYED
+      MENUITEM "Minimize", 300, GRAYED
+      MENUITEM SEPARATOR
+      MENUITEM "Close", 302, GRAYED
+    END
+    POPUP "Tools"
+    BEGIN
+      MENUITEM "Name", 114
+    END
+    POPUP "Help"
+    BEGIN
+      MENUITEM "Help... F1", 111
+    END
+  END
+END
+
+REPORTPOPMENU MENU
+BEGIN
+  POPUP ""
+  BEGIN
+    POPUP "Help"
+    BEGIN
+      MENUITEM "Help... F1", 111
+    END
+  END
+END
+

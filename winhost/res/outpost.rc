@@ -1,0 +1,6 @@
+#include <windows.h>
+#include "dialogs.rc"
+#include "menus.rc"
+#include "strings.rc"
+#include "cursors.rc"
+#include "rcdata.rc"
